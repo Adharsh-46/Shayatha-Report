@@ -1,0 +1,11 @@
+Farmer_ID,Age,District,Land_Area_Acres,Land_Type,Ownership_Status,Irrigation_Type,Land_Verified,Aadhaar_Linked,Season,Eligible
+F001,45,Warangal,3.5,Agricultural,Owner,Irrigated,Yes,Yes,Kharif,0
+F002,52,Nalgonda,1.2,Agricultural,Owner,Rainfed,Yes,Yes,Rabi,0
+F003,38,Karimnagar,0.8,Agricultural,Tenant,Rainfed,Yes,Yes,Kharif,1
+F004,60,Adilabad,5,Agricultural,Owner,Irrigated,Yes,No,Rabi,1
+F005,29,Medak,2,Non-Agricultural,Owner,Irrigated,Yes,Yes,Kharif,1
+F006,41,Siddipet,4.3,Agricultural,Owner,Rainfed,Yes,Yes,Rabi,0
+F007,55,Mahabubnagar,1,Agricultural,Owner,Rainfed,No,Yes,Kharif,1
+F008,34,Khammam,6.5,Agricultural,Owner,Irrigated,Yes,Yes,Rabi,0
+F009,48,Jagitial,2.7,Agricultural,Tenant,Irrigated,Yes,Yes,Kharif,1
+F010,63,Nizamabad,0.5,Agricultural,Owner,Rainfed,Yes,Yes,Rabi,1

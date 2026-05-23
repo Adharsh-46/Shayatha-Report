@@ -1,0 +1,7 @@
+Name,CGPA,Income,Attendance,Eligible (New Rule)
+Aarav Mehta,7.29,249640,80,0 (income too high)
+Arjun Kulkarni,9.96,148308,90,0 (income too high)
+Nisha Das,9.53,98657,85,1 (all conditions met)
+Mahima Jadhav,9.2,57252,78,1 (all conditions met)
+Vikram Adhikari,7.28,121145,82,0 (income too high)
+Manasa Gadde,9.86,139791,88,0 (income too high)

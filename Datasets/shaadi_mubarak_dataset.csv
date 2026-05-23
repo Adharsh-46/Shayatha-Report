@@ -1,0 +1,21 @@
+Applicant_ID,Bride_Age,Groom_Age,Religion,Minority_Status,Annual_Household_Income,Telangana_Resident,Has_Income_Certificate,Bride_Education_Level,Parents_Status,Marriage_Registered,Bride_Bank_Account,Eligible
+1,19,25,Muslim,Yes,150000,Yes,Yes,Secondary,Alive,Yes,Yes,Yes
+2,18,27,Muslim,Yes,210000,Yes,Yes,Primary,Alive,Yes,Yes,No
+3,22,29,Hindu,No,130000,Yes,Yes,Graduate,Alive,Yes,Yes,No
+4,20,30,Muslim,Yes,90000,Yes,Yes,None,Single Parent,Yes,Yes,Yes
+5,17,23,Muslim,Yes,80000,Yes,Yes,Secondary,Alive,Yes,Yes,No
+6,19,26,Muslim,Yes,50000,Yes,No,Primary,Alive,Yes,Yes,No
+7,21,28,Muslim,Yes,140000,No,Yes,Secondary,Alive,Yes,Yes,No
+8,24,32,Muslim,Yes,110000,Yes,Yes,Graduate,Alive,No,Yes,No
+9,19,25,Muslim,Yes,30000,Yes,Yes,Secondary,Orphan,Yes,Yes,Yes
+10,23,33,Christian,No,60000,Yes,Yes,Graduate,Alive,Yes,Yes,No
+11,20,27,Muslim,Yes,160000,Yes,Yes,Primary,Alive,Yes,No,No
+12,18,22,Muslim,Yes,40000,Yes,Yes,Secondary,Single Parent,Yes,Yes,Yes
+13,19,24,Muslim,Yes,125000,Yes,Yes,Graduate,Alive,Yes,Yes,Yes
+14,26,35,Muslim,Yes,100000,Yes,Yes,None,Alive,Yes,Yes,No
+15,21,29,Muslim,Yes,175000,Yes,Yes,Secondary,Alive,Yes,Yes,Yes
+16,18,28,Muslim,Yes,220000,Yes,Yes,Primary,Alive,Yes,Yes,No
+17,19,30,Muslim,Yes,95000,Yes,Yes,Secondary,Alive,Yes,Yes,Yes
+18,20,31,Muslim,Yes,180000,Yes,Yes,Graduate,Alive,Yes,Yes,Yes
+19,22,34,Muslim,Yes,250000,Yes,Yes,Secondary,Alive,Yes,Yes,No
+20,19,27,Muslim,Yes,70000,Yes,Yes,Primary,Orphan,Yes,Yes,Yes

@@ -1,0 +1,16 @@
+Person_ID,Age,Gender,Annual_Income,Employment_Status,Marital_Status,Has_Disability,Below_Poverty_Line,Urban_Rural,Has_Identity_Card,Eligible
+1,62,M,80000,Unemployed,Widowed,Yes,No,Urban,Yes,Yes
+2,70,F,45000,Unemployed,Widowed,Yes,Yes,Rural,Yes,Yes
+3,66,M,200000,Employed,Married,Yes,No,Urban,Yes,No
+4,75,F,30000,Unemployed,Single,No,Yes,Rural,Yes,Yes
+5,61,M,120000,Self-Employed,Married,Yes,No,Urban,No,No
+6,80,F,0,Unemployed,Widowed,Yes,Yes,Rural,Yes,Yes
+7,68,M,60000,Retired,Married,No,No,Urban,Yes,No
+8,72,F,50000,Unemployed,Widowed,Yes,Yes,Rural,Yes,Yes
+9,64,M,90000,Retired,Married,Yes,No,Urban,No,No
+10,78,F,40000,Unemployed,Single,Yes,Yes,Rural,Yes,Yes
+11,67,M,110000,Self-Employed,Married,Yes,No,Urban,Yes,No
+12,73,F,25000,Unemployed,Widowed,No,Yes,Rural,Yes,Yes
+13,82,M,0,Unemployed,Widowed,Yes,Yes,Rural,Yes,Yes
+14,65,F,130000,Retired,Married,Yes,No,Urban,No,No
+15,77,M,55000,Unemployed,Single,No,Yes,Rural,Yes,Yes

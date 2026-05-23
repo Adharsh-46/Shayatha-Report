@@ -1,0 +1,16 @@
+Person_ID,Age,Gender,Disability_Type,Disability_Percent,Income_Per_Year,Employment_Status,Urban_Rural,Education_Level,Has_Disability_Certificate,Supports_Dependents,Eligible
+1,24,M,Locomotor,45,120000,Unemployed,Urban,Secondary,Yes,No,Yes
+2,41,F,Visual,30,300000,Employed,Rural,Graduate,Yes,Yes,No
+3,36,M,Hearing,65,100000,Unemployed,Rural,Primary,Yes,Yes,Yes
+4,55,F,Multiple,80,0,Unemployed,Urban,None,Yes,Yes,Yes
+5,29,M,Intellectual,40,180000,Self-Employed,Urban,Secondary,No,No,No
+6,47,F,Locomotor,75,90000,Unemployed,Rural,Primary,Yes,Yes,Yes
+7,33,M,Visual,25,250000,Employed,Urban,Graduate,No,No,No
+8,62,F,Hearing,50,60000,Retired,Rural,None,Yes,Yes,Yes
+9,21,M,Locomotor,35,140000,Student,Urban,Graduate,No,No,No
+10,38,F,Multiple,90,0,Unemployed,Rural,None,Yes,Yes,Yes
+11,44,M,Visual,55,80000,Self-Employed,Urban,Secondary,Yes,Yes,Yes
+12,50,F,Hearing,20,350000,Employed,Urban,Graduate,Yes,Yes,No
+13,27,M,Locomotor,70,120000,Unemployed,Rural,Secondary,Yes,No,Yes
+14,31,F,Intellectual,85,0,Unemployed,Urban,None,Yes,Yes,Yes
+15,60,M,Multiple,60,90000,Retired,Rural,Primary,Yes,Yes,Yes

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahayatha Report Portal</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <h1>సహాయతా నివేదిక వ్యవస్థ</h1>
+    <p class="motto">ప్రతి నిర్ణయానికి స్పష్టమైన కారణం</p>
+  </div>
+</header>
+
+<div class="container">
+
+<!-- ===================================== -->
+<!-- LOGIN + REGISTER SECTION -->
+<!-- ===================================== -->
+<div class="step-section auth-section" id="loginSection">
+  <div class="auth-head text-center">
+    <h2>USER Authentication</h2>
+    <p class="auth-switch-title">Secure access portal</p>
+  </div>
+
+  <div class="auth-card-3d-wrap mx-auto" id="authCardWrap">
+    <div class="auth-card-3d-wrapper">
+      <div class="auth-card-face auth-card-front" id="loginBox">
+        <div class="auth-center-wrap">
+          <div class="auth-inner text-center">
+            <h4 class="auth-title">Log In</h4>
+
+            <div class="auth-form-group">
+              <input type="text" id="loginUser" class="auth-input" placeholder="Username" autocomplete="username">
+            </div>
+
+            <div class="auth-form-group">
+              <input type="password" id="loginPass" class="auth-input" placeholder="Password" autocomplete="current-password">
+              <button type="button" class="pass-toggle" onclick="togglePassword('loginPass', this)">
+                <span class="material-icons">visibility</span>
+              </button>
+            </div>
+
+            <button type="button" class="auth-action-btn" onclick="officerLogin()">
+              Login
+            </button>
+
+            <p class="auth-switch">
+              New User?
+              <button type="button" class="auth-link-btn" onclick="showRegister()">Register Here</button>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-card-face auth-card-back" id="registerBox">
+        <div class="auth-center-wrap">
+          <div class="auth-inner text-center">
+            <h4 class="auth-title">Sign Up</h4>
+
+            <div class="auth-form-group">
+              <input type="text" id="regUser" class="auth-input" placeholder="New Username" autocomplete="username">
+            </div>
+
+            <div class="auth-form-group">
+              <input type="password" id="regPass" class="auth-input" placeholder="New Password" autocomplete="new-password">
+              <button type="button" class="pass-toggle" onclick="togglePassword('regPass', this)">
+                <span class="material-icons">visibility</span>
+              </button>
+            </div>
+
+            <button type="button" class="auth-action-btn" onclick="officerRegister()">
+              Register
+            </button>
+
+            <p class="auth-switch">
+              Already Registered?
+              <button type="button" class="auth-link-btn" onclick="showLogin()">Back to Login</button>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================================== -->
+<!-- MAIN CONTENT -->
+<!-- ===================================== -->
+<div id="mainContent" style="display:none;">
+
+  <div style="display:flex; gap:15px; flex-wrap:wrap; margin-bottom:20px;">
+    <button type="button" class="submit" onclick="logoutOfficer()" style="background:#cc0000;">
+      Logout
+    </button>
+
+    <button type="button" class="submit" onclick="viewHistory()" style="background:#004A7F;">
+      View Application History
+    </button>
+  </div>
+
+  <!-- Scheme Selection -->
+  <div class="step-section">
+    <h2>పథకాన్ని ఎంచుకోండి (Select Scheme)</h2>
+
+    <div class="scheme-grid">
+
+      <div class="scheme-card" onclick="selectScheme('Scholarship', true, this)">
+        <div class="scheme-card-icon">🎓</div>
+        <h3>Scholarship</h3>
+      </div>
+
+      <div class="scheme-card" onclick="selectScheme('Raithu_Bandhu', true, this)">
+        <div class="scheme-card-icon">🌾</div>
+        <h3>Raithu Bandhu</h3>
+      </div>
+
+      <div class="scheme-card" onclick="selectScheme('Aasara_Pension', true, this)">
+        <div class="scheme-card-icon">👴</div>
+        <h3>Aasara Pension</h3>
+      </div>
+
+      <div class="scheme-card" onclick="selectScheme('Arogya_Sri', true, this)">
+        <div class="scheme-card-icon">🏥</div>
+        <h3>Arogya Sri</h3>
+      </div>
+
+      <div class="scheme-card" onclick="selectScheme('Housing Assistance', false, this)">
+        <div class="scheme-card-icon">🏠</div>
+        <h3>Housing Assistance</h3>
+      </div>
+
+      <div class="scheme-card" onclick="selectScheme('Women Welfare Scheme', false, this)">
+        <div class="scheme-card-icon">👩</div>
+        <h3>Women Welfare</h3>
+      </div>
+
+      <div class="scheme-card" onclick="selectScheme('Disability Support', false, this)">
+        <div class="scheme-card-icon">♿</div>
+        <h3>Disability Support</h3>
+      </div>
+
+    </div>
+
+    <p id="schemeStatus" style="margin-top:15px;font-weight:bold;color:green;">
+      No Scheme Selected
+    </p>
+  </div>
+
+  <!-- Applicant Form -->
+  <div class="eligibility-form" id="formSection" style="display:none;">
+
+    <h2>Applicant Form</h2>
+
+    <label for="name">పేరు (Name)</label>
+    <input type="text" id="name" autocomplete="name">
+
+    <label for="income">ఆదాయం (Income ₹)</label>
+    <input type="number" id="income" autocomplete="off">
+
+     <label for="age">వయస్సు (Age)</label>
+      <input type="number" id="age" autocomplete="off">
+
+    <!-- Scholarship -->
+    <div id="scholarshipFields" style="display:none;">
+      <label for="attendance">హాజరు % (Attendance)</label>
+      <input type="number" id="attendance" autocomplete="off">
+
+      <label for="marks">మార్కులు % (Marks)</label>
+      <input type="number" id="marks" autocomplete="off">
+    </div>
+
+    <!-- Pension -->
+    <div id="pensionFields" style="display:none;">
+    
+    </div>
+
+    <!-- Raithu -->
+    <div id="raithuFields" style="display:none;">
+      <label for="landdoc">భూమి పత్రాలు ఉన్నాయా?</label>
+      <select id="landdoc" autocomplete="off">
+        <option value="1">Yes</option>
+        <option value="0">No</option>
+      </select>
+    </div>
+
+    <!-- Arogya -->
+    <div id="arogyaFields" style="display:none;">
+      <label for="meddoc">వైద్య ధృవపత్రం ఉందా?</label>
+      <select id="meddoc" autocomplete="off">
+        <option value="1">Yes</option>
+        <option value="0">No</option>
+      </select>
+    </div>
+
+   <button type="button" class="submit" id="checkBtn">
+    Check Eligibility
+</button>
+  </div>
+
+  <!-- SHAP -->
+  <div class="step-section" id="shapSection" style="display:none;">
+    <h2>AI Explainability (SHAP Output)</h2>
+    <p>This graph explains why the applicant was Approved or Rejected.</p>
+    <img id="shapGraph" src="" style="width:100%;max-width:600px;border-radius:10px;">
+  </div>
+
+  <!-- Results -->
+  <div class="step-section" id="resultSection" style="display:none;">
+    <h2>Decision Output</h2>
+
+    <table class="report-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Status</th>
+          <th>Reason</th>
+          <th>Next Step</th>
+          <th>Receipt</th>
+        </tr>
+      </thead>
+      <tbody id="resultsBody"></tbody>
+    </table>
+  </div>
+
+</div>
+</div>
+
+<!-- History -->
+<div class="step-section" id="historySection" style="display:none;">
+  <h2>Application History</h2>
+
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Scheme</th>
+        <th>Status</th>
+        <th>Confidence</th>
+        <th>Reason</th>
+        <th>Date</th>
+        <th>Next Step</th>
+        <th>Receipt</th>
+      </tr>
+    </thead>
+    <tbody id="historyBody"></tbody>
+  </table>
+</div>
+
+<!-- Modal -->
+<div id="comingSoonModal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <h2 id="modalTitle"></h2>
+    <p>🚧 This scheme will be added in future updates.</p>
+
+    <button type="button" class="submit" onclick="closeModal()">
+      Close
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
